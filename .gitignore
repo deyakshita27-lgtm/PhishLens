@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database
+phishlens_history.db
+*.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+
+# System files
+.DS_Store
